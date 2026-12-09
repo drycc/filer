@@ -29,7 +29,7 @@ test-cover:
 	${DEV_ENV_CMD} test-cover.sh
 
 podman-build:
-	podman build -t ${IMAGE} --build-arg LDFLAGS=${LDFLAGS} --build-arg CODENAME=${CODENAME} .
+	podman build -t ${IMAGE} --build-arg LDFLAGS=${LDFLAGS} --build-arg CODENAME=${CODENAME} --build-arg DEV_REGISTRY=${DEV_REGISTRY} .
 	podman tag ${IMAGE} ${MUTABLE_IMAGE}
 
 .PHONY: bootstrap podman-build test test-style test-unit test-cover
