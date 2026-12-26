@@ -1,6 +1,6 @@
 # Drycc Filer
 
-[![Build Status](https://woodpecker.drycc.cc/api/badges/drycc/filer/status.svg)](https://woodpecker.drycc.cc/drycc/filer)
+[![Build Status](https://woodpecker.drycc.dev/api/badges/drycc/filer/status.svg)](https://woodpecker.drycc.dev/drycc/filer)
 [![codecov](https://codecov.io/gh/drycc/filer/graph/badge.svg?token=mdHMyJabMy)](https://codecov.io/gh/drycc/filer)
 [![Go Report Card](https://goreportcard.com/badge/github.com/drycc/filer)](https://goreportcard.com/report/github.com/drycc/filer)
 [![codebeat badge](https://codebeat.co/badges/753e5188-2ffa-4f43-b8b4-340166a2b98c)](https://codebeat.co/projects/github-com-drycc-filer-main)
@@ -77,7 +77,7 @@ After you have those dependencies, build your code with `make build` and execute
 
 ## Dogfooding
 
-Please follow the instructions on the [official Drycc docs](http://www.drycc.cc/docs) to install and configure your Drycc Workflow cluster and all related tools, and deploy and configure an app on Drycc Workflow.
+Please follow the instructions on the [official Drycc docs](http://www.drycc.dev/docs) to install and configure your Drycc Workflow cluster and all related tools, and deploy and configure an app on Drycc Workflow.
 
 [prs]: https://github.com/drycc/filer/pulls
 [issues]: https://github.com/drycc/filer/issues

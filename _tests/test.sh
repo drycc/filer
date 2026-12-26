@@ -9,7 +9,7 @@ YELLOW='\033[1;33m'
 NC='\033[0m'
 
 # Test configuration
-IMAGE_NAME="${IMAGE:-registry.drycc.cc/drycc/filer:canary}"
+IMAGE_NAME="${IMAGE:-registry.drycc.dev/drycc/filer:canary}"
 CONTAINER_NAME="filer-test"
 PING_PORT=8081
 RCLONE_PORT=8014
